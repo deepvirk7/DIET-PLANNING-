@@ -87,9 +87,6 @@ diet_plan/
 ---
 
 
-## 📬 Contact
 
-Created by **[jobannagra](https://huggingface.co/jobannagra)**
-Feel free to reach out for suggestions or collaborations!
 
 ---
